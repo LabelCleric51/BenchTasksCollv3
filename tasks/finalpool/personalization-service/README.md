@@ -1,0 +1,1 @@
+Implemented task: personalization-service | Implementor: lv | Source branch: lv | Source path: tasks/lv/personalization-service | Status: implemented

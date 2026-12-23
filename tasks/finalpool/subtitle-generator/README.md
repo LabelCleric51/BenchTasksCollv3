@@ -1,0 +1,1 @@
+Implemented task: subtitle-generator | Implementor: haoze | Source branch: haoze | Source path: tasks/haoze/subtitle-generator | Status: implemented

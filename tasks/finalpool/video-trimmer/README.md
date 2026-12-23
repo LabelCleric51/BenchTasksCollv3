@@ -1,0 +1,1 @@
+Implemented task: video-trimmer | Implementor: haoze | Source branch: haoze | Source path: tasks/haoze/video-trimmer | Status: implemented

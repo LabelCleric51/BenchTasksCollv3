@@ -1,0 +1,1 @@
+Implemented task: feedback-collector | Implementor: lv | Source branch: lv | Source path: tasks/lv/feedback-collector | Status: implemented

@@ -1,0 +1,1 @@
+Implemented task: image-processor | Implementor: wenshuo-dev | Source branch: wenshuo-dev | Source path: tasks/wenshuo/image-processor | Status: implemented
