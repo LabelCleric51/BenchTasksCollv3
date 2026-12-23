@@ -1,0 +1,1 @@
+Implemented task: wishlist-manager | Implementor: fan-dev | Source branch: fan-dev | Source path: tasks/fan/wishlist-manager | Status: implemented
