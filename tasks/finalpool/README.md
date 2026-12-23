@@ -1,6 +1,6 @@
 # Final Pool — Implemented Tasks (54)
 
-This branch contains the implemented tasks from the Notion **Task Tracker** in `tasks/finalpool/`.
+This directory contains the implemented tasks from the Notion Task Tracker under tasks/finalpool/.
 
 - fan-dev: coupon-manager, price-tracker
 - gyy: blog-engine, cms-builder, content-scheduler, social-publisher
@@ -17,4 +17,4 @@ This branch contains the implemented tasks from the Notion **Task Tracker** in `
 - yuzhen-dev: alert-system, invoice-generator, data-validator, form-builder, permission-manager, payment-processor
 - zhaochen: load-balancer, template-engine
 
-Each task directory contains a README identifying the implemented task, implementor, source branch/path, and status `implemented`.
+Each task directory contains a README identifying the implemented task, implementor, source branch/path, and status implemented.
